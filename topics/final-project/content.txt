@@ -1,0 +1,60 @@
+FOOTER on all the pages=
+© Nicola Fournier, cart 211, fall 2026, final-project
+
+H1 on all the pages=
+Government of Imeraca
+H2 =
+Please answer honestly
+
+Home page******************************************************************
+Imeraca logo
+
+This is the governemnt issued form, details stated in article 220 of the citizen code of conduct. You will follow a simple survey
+where you are duly advized to answer to the best of your capabilities. Failure to do so will ensue immediate arrestation and
+forceful search of your premise, local digital storage units and places of frequent visit.
+
+(Button) Proceed
+
+
+Quiz pages (2-4, 6-8)******************************************************************
+
+H2= Answer honestly
+
+"prompt for the question"
+
+grid of 4 choices regarding the question, somehow keep a value from an answer.
+
+Conclusion pages (5 and 9)******************************************************************\
+
+H3 = According to the answers you provided, you (may) have commited:
+
+H2 = conclusion based on values from previous screens
+
+(for page 5 exclusively) ------------
+
+Thank you for your cooperation so far. Please continue to cooperate with our questions.
+---------------
+
+(for page 9 exclusively) ------------
+
+list of different infractions formatted:
+H3 = name of infractions
+
+estimate number of times commited
+
+"description of crime and sentence average"
+---------------
+
+Final page******************************************************************
+
+H2 = The form has concluded, thank you for your cooperation.
+
+H3 (depending on values from answers) = following actions after the form
+
+Your answers and this result has been registered into our database. Under article 220, you may go through our goverenment
+support to request an addition to the data provided. You may not rescind any statements.
+
+Credits, not on the site******************************************************************
+Text and images comes from: https://humansofnyarchive.com
+
+
